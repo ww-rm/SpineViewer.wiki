@@ -1,5 +1,7 @@
 # [SpineViewer](https://github.com/ww-rm/SpineViewer)
 
+**当前内容为v0.15.0之前的旧版说明, 新版说明还在编写中, 此文仅供参考.**
+
 ## 骨骼导入
 
 有 3 种模式导入骨骼文件.
